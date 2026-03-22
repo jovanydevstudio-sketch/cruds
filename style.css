@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+}
+
+.crud{
+    width: 80%;
+    margin: auto;
+}
+.head{
+    text-align: center;
+    margin: 10px 0;
+}
+input{
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    background: #111;
+    margin: 4px 0;
+    border-radius: 5px;
+    padding: 4px;
+    color: aliceblue;
+}
+input:focus{
+    background: #000;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.price input{
+    width: 20%;
+}
+#total{
+    background: transparent;
+    border: 1px solid aliceblue;
+    border-radius: 5px;
+    padding: 4px 2px;
+}
+#total::before{
+    content: 'total:';
+}
+button{
+    width: 100%;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    background: #4f4e4e;
+    border-radius: 20px;
+}
+button:hover{
+    background: #777777;
+    letter-spacing: 1px;
+    transition: 0.5s;
+}
+.btnsearch{
+    display: flex;
+    justify-content: space-between;
+}
+.btnsearch button{
+    width: 45%;
+}
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+table th{
+    text-transform: uppercase;
+}
+th,td{
+    padding: 5px;
+}
+
+#deleteAll{
+    margin: 20px 0;
+}
+
+.error-shake {
+    background-color: #ff00003b !important; /* Light red */
+    border: 1px solid red !important;
+    animation: shake 0.3s linear;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
